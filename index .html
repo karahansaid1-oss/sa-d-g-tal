@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAIDIGITAL - Dijitalde Zirve Noktası</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="scroll-progress"></div>
+        <a href="#home" class="logo">SAIDIGITAL</a>
+        <nav class="main-nav" id="main-nav">
+            <a href="#home" class="nav-item">Ana Sayfa</a>
+            <a href="#services" class="nav-item">Hizmetlerimiz</a>
+            <a href="#about" class="nav-item">Hakkımızda</a>
+            <a href="#blog" class="nav-item">Blog</a>
+            <a href="#contact" class="nav-item btn primary-btn-sm">İletişim</a>
+        </nav>
+        <button class="hamburger-menu" id="hamburger-btn" aria-label="Menü Aç/Kapat">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+    </header>
+
+    <section id="home" class="hero section-padding">
+        <div class="trust-bar-container reveal delay-100">
+            <div class="trust-item"><i class="fa-solid fa-rocket"></i> 100+ Başarılı Proje</div>
+            <div class="trust-item"><i class="fa-solid fa-star"></i> %95 Müşteri Memnuniyeti</div>
+            <div class="trust-item"><i class="fa-brands fa-google"></i> Google Partner</div>
+        </div>
+        
+        <div class="hero-wave"></div> 
+        <div class="hero-container reveal delay-200">
+            <div class="hero-content">
+                <h1>
+                    Geleceğe Yön Veren Dijital Stratejiler.
+                    <span class="rotating-text-container">
+                        <span id="rotating-text" class="rotating-text"></span>
+                    </span>
+                </h1>
+                <p class="slogan-text">Saidigital, sadece tıklama değil, kalıcı gelir getiren veri odaklı stratejiler sunar. Hemen şimdi zirveye çıkın.</p>
+                <div class="hero-cta-group">
+                    <a href="#contact" class="btn primary-btn pulse-effect">Teklif Al, Büyümeye Başla!</a>
+                    <a href="#services" class="btn secondary-btn">Çözümlerimizi Gör</a>
+                </div>
+            </div>
+            <div class="hero-illustration" id="hero-charts">
+                <div class="chart-container">
+                    <div class="chart-bar-wrapper">
+                        <div class="chart-bar"><div class="bar-fill" data-percent="75"></div></div>
+                        <span class="chart-label">Dönüşüm Artışı</span>
+                    </div>
+                    <div class="chart-bar-wrapper">
+                        <div class="chart-bar"><div class="bar-fill" data-percent="90"></div></div>
+                        <span class="chart-label">Organik Trafik</span>
+                    </div>
+                    <div class="chart-bar-wrapper">
+                        <div class="chart-bar"><div class="bar-fill" data-percent="65"></div></div>
+                        <span class="chart-label">Reklam ROI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="services" class="services section-padding bg-light">
+        <h2 class="section-title reveal">Temel Büyüme Çözümlerimiz</h2>
+        <p class="section-description reveal delay-100">Ajansımız, markanızın ihtiyacı olan her dijital alanda uzmandır. İşte temel güç alanlarımız:</p>
+        
+        <div class="service-grid">
+            <div class="service-card reveal delay-200">
+                <i class="fa-solid fa-magnifying-glass-chart fa-3x icon-purple"></i>
+                <h3>Teknik ve Stratejik SEO</h3>
+                <p>Web sitenizin görünmeyen hatalarını düzeltir, anahtar kelime otoritesini inşa eder ve Google'ın ilk sayfasında yerinizi garantileriz.</p>
+                <a href="#" class="service-link" data-modal-target="seo-modal-content">SEO Sürecimiz <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="service-card reveal delay-300">
+                <i class="fa-solid fa-bullhorn fa-3x icon-purple"></i>
+                <h3>Hedefli Performans Reklamcılığı</h3>
+                <p>Gereksiz harcamaları durdurun. Google, Instagram ve Facebook'ta doğru kitleye, doğru zamanda ulaşarak satışlarınızı anında artırın.</p>
+                <a href="#" class="service-link" data-modal-target="ads-modal-content">Reklam Çözümleri <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="service-card reveal delay-400">
+                <i class="fa-solid fa-pen-nib fa-3x icon-purple"></i>
+                <h3>Kitleyi Bağlayan İçerik Üretimi</h3>
+                <p>Sadece yazı değil; müşteriyi eğiten, marka değerini yansıtan ve sadakati artıran bloglar, makaleler ve videolar üretiyoruz.</p>
+                <a href="#" class="service-link" data-modal-target="content-modal-content">İçerik Stratejisi <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+
+        <div class="services-stats-container">
+            <h3 class="subsection-title reveal">Verilerle Kanıtlanmış Başarı Hikayeleri</h3>
+             
+            <div class="key-stats reveal delay-500">
+                <div class="stat-box">
+                    <span class="stat-number" data-target="98">0</span><span>%</span>
+                    <p class="stat-label">Müşteri Koruma Oranı</p>
+                </div>
+                 <div class="stat-box">
+                    <span class="stat-number" data-target="25">0</span><span>X</span>
+                    <p class="stat-label">Ortalama ROI Artışı</p>
+                </div>
+                 <div class="stat-box">
+                    <span class="stat-number" data-target="15000">0</span><span>+</span>
+                    <p class="stat-label">Başarılı Anahtar Kelime</p>
+                </div>
+                 <div class="stat-box">
+                    <span class="stat-number" data-target="7">0</span><span>/7</span>
+                    <p class="stat-label">Hızlı Destek Erişimi</p>
+                </div>
+            </div>
+
+            <h3 class="subsection-title reveal delay-600" style="margin-top: 5rem;">Başarı Örnekleri</h3>
+            <div class="case-study-grid reveal delay-700">
+                <div class="case-study-card">
+                    <div class="case-study-image" style="background-image: url('https://picsum.photos/400/300?random=10');">
+                        <div class="case-study-overlay">
+                            <span class="case-study-metric">+200% Organik Trafik</span>
+                        </div>
+                    </div>
+                    <div class="case-study-content"><h4>E-Ticaret Lideri İçin SEO Yükseltmesi</h4></div>
+                </div>
+                <div class="case-study-card">
+                    <div class="case-study-image" style="background-image: url('https://picsum.photos/400/300?random=11');">
+                        <div class="case-study-overlay"><span class="case-study-metric">-40% Müşteri Edinme Maliyeti</span></div>
+                    </div>
+                    <div class="case-study-content"><h4>SaaS Platformu İçin Performans Reklamları</h4></div>
+                </div>
+                <div class="case-study-card">
+                    <div class="case-study-image" style="background-image: url('https://picsum.photos/400/300?random=12');">
+                        <div class="case-study-overlay"><span class="case-study-metric">3X Marka Etkileşimi</span></div>
+                    </div>
+                    <div class="case-study-content"><h4>Finans Teknolojileri İçin İçerik Stratejisi</h4></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about section-padding">
+        <h2 class="section-title reveal">Şirket Hikayemiz ve Vizyonumuz</h2>
+        <p class="section-description reveal delay-100">Saidigital, Said tarafından tutkuyla kuruldu. Amacımız sadece sıralama değil, pazar liderliği yaratmaktır.</p>
+
+        <div class="about-container">
+            <div class="about-content reveal">
+                <p class="lead-text">Biz sadece bir ajans değiliz; dijital dünyada yanınızdaki <strong>stratejik ortağınızız</strong>. Ben <strong>Said</strong>, ve ekibimle birlikte, her projeye kişisel tutkumuzu ve analitik zekamızı katıyoruz.</p>
+                <div class="features-grid">
+                    <div class="feature-item">
+                        <i class="fa-solid fa-brain"></i>
+                        <h4>Veri Odaklı Yaklaşım</h4>
+                        <p>Tahmin değil, ispatlanmış verilerle çalışır, her adımı ölçülebilir kılarız.</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fa-solid fa-handshake-angle"></i>
+                        <h4>Kişisel İlgi & Destek</h4>
+                        <p>Projenizin büyüklüğü ne olursa olsun, en üst düzeyde ilgi ve şeffaflık görürsünüz.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-visual reveal delay-200">
+                <div class="doughnut-chart-container">
+                    <div class="doughnut-chart">
+                        <div class="chart-center-text"><strong>100%</strong><span>Veri Odaklı</span></div>
+                    </div>
+                    <div class="chart-legend"><span class="dot seo"></span>SEO <span class="dot ads"></span>Reklam <span class="dot content"></span>İçerik</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="blog" class="blog section-padding bg-light">
+        <h2 class="section-title reveal decorated">Dijital Dünyadan En Son Haberler</h2>
+        <p class="section-description reveal delay-100">Sektördeki en son trendler, SEO sırları ve reklam stratejileri hakkında bilgi edinin.</p>
+        <div class="blog-carousel-wrapper reveal">
+            <div class="blog-container" id="blog-container">
+                <article class="post">
+                    <div class="post-visual"><img src="https://picsum.photos/400/300?random=1" alt="Blog Görseli 1" class="img-visual"></div>
+                    <div class="post-content">
+                        <h3>SEO'da Yapay Zeka Devrimi</h3><p>Yeni nesil yapay zeka algoritmaları SEO'yu nasıl etkiliyor? Önümüzdeki dönemde neler yapmalısınız?</p><a href="#" class="read-more">Devamını Oku <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="post">
+                    <div class="post-visual"><img src="https://picsum.photos/400/300?random=2" alt="Blog Görseli 2" class="img-visual"></div>
+                    <div class="post-content">
+                        <h3>Performans Reklamlarında Bütçe Sırları</h3><p>A/B testleri, hedef kitle segmentasyonu ve yeniden pazarlama taktiklerini derinlemesine inceledik.</p><a href="#" class="read-more">Devamını Oku <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="post">
+                    <div class="post-visual"><img src="https://picsum.photos/400/300?random=3" alt="Blog Görseli 3" class="img-visual"></div>
+                    <div class="post-content">
+                        <h3>Web Vitals Skorunuzu %80 Artıracak Checklist</h3><p>Core Web Vitals puanınızı yükselterek hem sıralamanızı hem de kullanıcı deneyiminizi iyileştirin.</p><a href="#" class="read-more">Devamını Oku <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+            <button class="carousel-nav prev" id="blog-prev"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="carousel-nav next" id="blog-next"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <section id="contact" class="contact section-padding">
+        <h2 class="section-title reveal decorated">Projelere Hemen Başlayalım</h2>
+        <p class="section-description reveal delay-100">Hedeflerinizi anlatın, size özel bir strateji oluşturalım.</p>
+        <div class="contact-container reveal">
+            <div class="contact-form-area">
+                <!-- FormSubmit.co Entegrasyonu -->
+                <form id="contact-form" action="https://formsubmit.co/hello@saidigital.com" method="POST">
+                    <input type="text" name="name" placeholder="Adınız Soyadınız" required>
+                    <input type="email" name="email" placeholder="İş E-posta Adresiniz" required>
+                    <textarea name="message" placeholder="Projenizi ve Hedeflerinizi Anlatın..." rows="6" required></textarea>
+                    <input type="hidden" name="_next" value="https://yourdomain.com/tesekkurler.html"> <!-- Siteyi yayınlayınca tam adresi girin -->
+                    <input type="hidden" name="_captcha" value="false"> <!-- İsteğe bağlı: Spam filtresini devre dışı bırakır -->
+                    <button type="submit" class="btn primary-btn">Ücretsiz Teklif Alın <i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+            <div class="contact-info-area">
+                <h3>Veya Bize Doğrudan Ulaşın</h3>
+                <div class="info-box"><i class="fa-solid fa-location-dot fa-2x"></i><p>**ADRES:** Dijital Merkez Mah. Veri Sok. No: 42, İstanbul, Türkiye</p></div>
+                <div class="info-box"><i class="fa-solid fa-envelope fa-2x"></i><p>**E-POSTA:** hello@saidigital.com</p></div>
+                <div class="info-box"><i class="fa-solid fa-phone fa-2x"></i><p>**TELEFON:** +90 555 123 45 67</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================================== -->
+    <!-- HİZMET DETAY MODALI (POPUP) -->
+    <!-- ========================================================== -->
+    <div class="modal-overlay" id="modal-overlay"></div>
+    <div class="modal" id="service-modal">
+        <div class="modal-header">
+            <h3 id="modal-title">Hizmet Detayı</h3>
+            <button class="modal-close" id="modal-close-btn">&times;</button>
+        </div>
+        <div class="modal-body" id="modal-body">
+            <!-- İçerik JavaScript ile buraya yüklenecek -->
+        </div>
+    </div>
+
+    <!-- Modal İçerikleri (Gizli) -->
+    <div class="modal-contents" style="display: none;">
+        <div id="seo-modal-content">
+            <h3 class="modal-content-title">Teknik ve Stratejik SEO Sürecimiz</h3>
+            <p>Başarılı bir SEO stratejisi, sadece anahtar kelimelerden ibaret değildir. Sürecimiz, markanızın dijital temelini sağlamlaştırmak üzerine kuruludur:</p>
+            <ul>
+                <li><strong>Teknik Analiz:</strong> Site hızı, mobil uyumluluk, index hataları gibi kritik teknik sorunları tespit edip çözeriz.</li>
+                <li><strong>Rakip ve Pazar Analizi:</strong> Rakiplerinizin güçlü ve zayıf yönlerini analiz eder, pazarınızdaki boşlukları sizin için birer fırsata çeviririz.</li>
+                <li><strong>İçerik Stratejisi:</strong> Hedef kitlenizin aradığı sorulara cevap veren, değerli ve otoriter içerikler üretiriz.</li>
+                <li><strong>Link İnşası:</strong> Sektörünüzde güvenilir kaynaklardan referanslar (backlink) alarak sitenizin otoritesini artırırız.</li>
+                <li><strong>Şeffaf Raporlama:</strong> Aylık raporlarla sıralama artışlarınızı, trafik kazançlarınızı ve hedeflere ne kadar yaklaştığınızı net bir şekilde sunarız.</li>
+            </ul>
+        </div>
+        <div id="ads-modal-content">
+            <h3 class="modal-content-title">Hedefli Performans Reklamcılığı</h3>
+            <p>Reklam bütçenizin her kuruşunu, potansiyel müşteriye dönüştürmek için kullanıyoruz. Stratejimiz, veri ve yaratıcılığı birleştirir:</p>
+            <ul>
+                <li><strong>Kitle Tespiti:</strong> Demografik bilgiler, ilgi alanları ve online davranışlara göre en doğru hedef kitleyi belirleriz.</li>
+                <li><strong>A/B Testleri:</strong> Farklı reklam metinleri ve görsellerini sürekli test ederek en yüksek dönüşümü sağlayan kombinasyonu buluruz.</li>
+                <li><strong>Dönüşüm Optimizasyonu (CRO):</strong> Reklamdan gelen kullanıcıların sitenizde istediğiniz eylemi (satın alma, form doldurma vb.) gerçekleştirmesi için açılış sayfalarınızı optimize ederiz.</li>
+                <li><strong>Yeniden Pazarlama (Remarketing):</strong> Sitenizi ziyaret etmiş ancak dönüşüm sağlamamış kullanıcılara, özel tekliflerle kendimizi tekrar hatırlatırız.</li>
+            </ul>
+        </div>
+        <div id="content-modal-content">
+            <h3 class="modal-content-title">Kitleyi Bağlayan İçerik Stratejisi</h3>
+            <p>İçerik, markanızın sesidir. Biz bu sesi, müşterilerinizle kalıcı bir bağ kurmak için kullanırız:</p>
+            <ul>
+                <li><strong>İçerik Takvimi:</strong> Marka hedeflerinize uygun, düzenli ve stratejik bir içerik yayın takvimi oluştururuz.</li>
+                <li><strong>Farklı Formatlar:</strong> Blog yazıları, infografikler, videolar, e-kitaplar gibi farklı formatlarda içerikler üreterek kitlenizin ilgisini canlı tutarız.</li>
+                <li><strong>SEO Uyumlu Yazım:</strong> Ürettiğimiz her içerik, arama motorlarında üst sıralarda yer alması için SEO prensiplerine uygun olarak hazırlanır.</li>
+                <li><strong>Değer Odaklılık:</strong> "Satın al" demek yerine, kitlenizin sorunlarına çözüm sunan, onları eğiten ve bilgilendiren içeriklere odaklanırız. Bu, marka sadakati yaratmanın en etkili yoludur.</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer class="main-footer">
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <h3>SAIDIGITAL</h3>
+                <p>Dijitalde İz Bırakın. SEO ile Büyüyün.</p>
+                <div class="social-links">
+                    <a href="#" title="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" title="Linkedin"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col links-col">
+                <h3>Keşfet</h3>
+                <ul>
+                    <li><a href="#about">Hakkımızda</a></li>
+                    <li><a href="#services">Hizmetlerimiz</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#">Gizlilik Politikası</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col resources-col">
+                <h3>Uzmanlık Alanları</h3>
+                <ul>
+                    <li><a href="#services">Kapsamlı SEO</a></li>
+                    <li><a href="#services">Performans Reklamcılığı</a></li>
+                    <li><a href="#services">İçerik Stratejisi</a></li>
+                    <li><a href="#">Web Analizi</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col newsletter-col">
+                <h3>Haberdar Olun</h3>
+                <p>Sektördeki en son trendleri ve ipuçlarını kaçırmayın.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="E-posta adresiniz" required>
+                    <button type="submit" aria-label="Abone Ol"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 SAIDIGITAL. Tüm Hakları Saklıdır. | Bu site Kodlama Desteği ile oluşturulmuştur.</p>
+        </div>
+    </footer>
